@@ -1,0 +1,5 @@
+seeds: {dev: [1, 2], heldout: [41, 42, 43]}
+images_per_seed: 1500
+training_seed: 7
+estimator_seed: 8
+samples_for_dashboard: 8

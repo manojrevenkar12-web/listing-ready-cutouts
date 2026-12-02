@@ -1,0 +1,16 @@
+.wrap { display: grid; gap: var(--space-4); }
+.toggle { display: inline-flex; justify-self: start; background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; padding: 3px; }
+.toggle button { font: inherit; font-size: var(--step--1); border: 0; background: transparent; color: var(--ink-2); padding: var(--space-2) var(--space-4); border-radius: 999px; cursor: pointer; transition: background var(--dur-quick) var(--ease-out), color var(--dur-quick) var(--ease-out); }
+.toggle .on { background: var(--ink); color: var(--surface); }
+.wall { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-3); }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; display: grid; }
+.plate { position: relative; aspect-ratio: 1; background: var(--plate); display: grid; }
+.plate img { grid-area: 1 / 1; width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+.meta { display: grid; gap: 2px; padding: var(--space-2) var(--space-3) var(--space-3); font-size: 0.8rem; }
+.cat { font-family: var(--display); font-size: var(--step-0); font-weight: 600; }
+.inHouse, .api { font-weight: 600; display: inline-flex; align-items: center; gap: var(--space-2); }
+.inHouse { color: var(--in-house); }
+.api { color: var(--api); }
+.inHouse::before, .api::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.verdict { color: var(--ink-2); }
+@media (max-width: 900px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -1,0 +1,18 @@
+.figure { display: grid; gap: var(--space-2); }
+.list { list-style: none; padding: 0; display: grid; gap: var(--space-2); }
+.row { display: grid; grid-template-columns: minmax(12rem, 22rem) 1fr 6.5rem; align-items: center; gap: var(--space-4); }
+.label { font-size: var(--step--1); display: grid; }
+.note { color: var(--ink-2); font-size: 0.78rem; }
+.track { position: relative; height: 1.25rem; }
+.zero { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--rule-strong); }
+.bar { position: absolute; top: 0; bottom: 0; border-radius: 0 6px 6px 0; }
+.model { background: var(--model); }
+.status-quo { background: var(--status-quo); }
+.other { background: var(--other); }
+.clipped { background-image: linear-gradient(90deg, transparent calc(100% - 14px), var(--surface) calc(100% - 14px), var(--surface) calc(100% - 10px), transparent calc(100% - 10px)); }
+.value { font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; font-size: var(--step--1); }
+.caption { color: var(--ink-2); font-size: var(--step--1); max-width: var(--measure); }
+@media (max-width: 720px) {
+  .row { grid-template-columns: 1fr 5.5rem; }
+  .track { grid-column: 1 / -1; grid-row: 2; }
+}

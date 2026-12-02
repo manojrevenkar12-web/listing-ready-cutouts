@@ -1,0 +1,347 @@
+{
+  "split": "dev",
+  "seeds": [
+    1,
+    2
+  ],
+  "config_hash": "7b9b902928b8ebb6",
+  "photos": 3000,
+  "in_house_latency_ms": 6.640987000025689,
+  "training_seconds": {
+    "generic": 34.29733227600002,
+    "finetuned": 104.07482764299994,
+    "no_boundary": 110.81602614899998
+  },
+  "escalation_threshold": 0.0392156862745098,
+  "estimator_training_reject_rate": 0.2693333333333333,
+  "designs": {
+    "buy_premium": {
+      "photos": 3000.0,
+      "iou": 0.9541864848080847,
+      "boundary_f1": 0.9699711878057463,
+      "thin_parts_kept": 0.8859997456391105,
+      "shadow_kept": 0.060067020268482194,
+      "rejected_per_1k": 79.33333333333333,
+      "rejected_low_contrast_per_1k": 116.51917404129794,
+      "sent_to_api": 1.0,
+      "processing_eur_per_1k": 20.0,
+      "total_eur_per_1k": 67.6,
+      "p50_latency_ms": 1050.29800520352,
+      "p95_latency_ms": 1369.0603671885517,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 30.35413153456998,
+          "iou": 0.9811710797153346,
+          "sent_to_api": 1.0
+        },
+        "bags": {
+          "rejected_per_1k": 118.5064935064935,
+          "iou": 0.9662670265492591,
+          "sent_to_api": 1.0
+        },
+        "bottles": {
+          "rejected_per_1k": 118.0679785330948,
+          "iou": 0.9639843018081321,
+          "sent_to_api": 1.0
+        },
+        "jewellery": {
+          "rejected_per_1k": 126.38580931263857,
+          "iou": 0.8436541160226758,
+          "sent_to_api": 1.0
+        },
+        "shoes": {
+          "rejected_per_1k": 30.729833546734955,
+          "iou": 0.9809849996949349,
+          "sent_to_api": 1.0
+        }
+      }
+    },
+    "buy_budget": {
+      "photos": 3000.0,
+      "iou": 0.8073045028471856,
+      "boundary_f1": 0.8743373677504975,
+      "thin_parts_kept": 0.38448385796731954,
+      "shadow_kept": 0.3193285572450595,
+      "rejected_per_1k": 432.3333333333333,
+      "rejected_low_contrast_per_1k": 579.6460176991151,
+      "sent_to_api": 1.0,
+      "processing_eur_per_1k": 4.0,
+      "total_eur_per_1k": 263.4,
+      "p50_latency_ms": 651.4341913916282,
+      "p95_latency_ms": 873.9900459639125,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 185.4974704890388,
+          "iou": 0.9155658832617033,
+          "sent_to_api": 1.0
+        },
+        "bags": {
+          "rejected_per_1k": 626.6233766233767,
+          "iou": 0.8486103577289825,
+          "sent_to_api": 1.0
+        },
+        "bottles": {
+          "rejected_per_1k": 663.6851520572451,
+          "iou": 0.8448680588916053,
+          "sent_to_api": 1.0
+        },
+        "jewellery": {
+          "rejected_per_1k": 640.7982261640798,
+          "iou": 0.3799961048988255,
+          "sent_to_api": 1.0
+        },
+        "shoes": {
+          "rejected_per_1k": 180.53777208706788,
+          "iou": 0.9123936890864736,
+          "sent_to_api": 1.0
+        }
+      }
+    },
+    "build_generic": {
+      "photos": 3000.0,
+      "iou": 0.5717729406686608,
+      "boundary_f1": 0.4318138574544491,
+      "thin_parts_kept": 0.05191623401294231,
+      "shadow_kept": 0.04714208648355761,
+      "rejected_per_1k": 977.3333333333334,
+      "rejected_low_contrast_per_1k": 998.5250737463127,
+      "sent_to_api": 0.0,
+      "processing_eur_per_1k": 0.3,
+      "total_eur_per_1k": 586.7,
+      "p50_latency_ms": 6.640987000025689,
+      "p95_latency_ms": 6.640987000025689,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 946.0370994940978,
+          "iou": 0.6545485790521202,
+          "sent_to_api": 0.0
+        },
+        "bags": {
+          "rejected_per_1k": 1000.0,
+          "iou": 0.6768401484145847,
+          "sent_to_api": 0.0
+        },
+        "bottles": {
+          "rejected_per_1k": 996.422182468694,
+          "iou": 0.6411377925239972,
+          "sent_to_api": 0.0
+        },
+        "jewellery": {
+          "rejected_per_1k": 1000.0,
+          "iou": 0.038898352380720175,
+          "sent_to_api": 0.0
+        },
+        "shoes": {
+          "rejected_per_1k": 956.4660691421255,
+          "iou": 0.6841213831755082,
+          "sent_to_api": 0.0
+        }
+      }
+    },
+    "build_finetuned": {
+      "photos": 3000.0,
+      "iou": 0.9292047742606354,
+      "boundary_f1": 0.947330457904179,
+      "thin_parts_kept": 0.8589478099326744,
+      "shadow_kept": 0.014745424733216168,
+      "rejected_per_1k": 255.33333333333334,
+      "rejected_low_contrast_per_1k": 398.2300884955752,
+      "sent_to_api": 0.0,
+      "processing_eur_per_1k": 0.3,
+      "total_eur_per_1k": 153.49999999999997,
+      "p50_latency_ms": 6.640987000025689,
+      "p95_latency_ms": 6.640987000025689,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 143.3389544688027,
+          "iou": 0.9778405442816728,
+          "sent_to_api": 0.0
+        },
+        "bags": {
+          "rejected_per_1k": 191.55844155844156,
+          "iou": 0.9638376000880658,
+          "sent_to_api": 0.0
+        },
+        "bottles": {
+          "rejected_per_1k": 211.0912343470483,
+          "iou": 0.9618182705208952,
+          "sent_to_api": 0.0
+        },
+        "jewellery": {
+          "rejected_per_1k": 740.5764966740577,
+          "iou": 0.7141476458695938,
+          "sent_to_api": 0.0
+        },
+        "shoes": {
+          "rejected_per_1k": 142.12548015364916,
+          "iou": 0.9658052712679365,
+          "sent_to_api": 0.0
+        }
+      }
+    },
+    "cascade": {
+      "photos": 3000.0,
+      "iou": 0.9601429840673124,
+      "boundary_f1": 0.9733740921371732,
+      "thin_parts_kept": 0.9145481245222576,
+      "shadow_kept": 0.03833819810330162,
+      "rejected_per_1k": 59.333333333333336,
+      "rejected_low_contrast_per_1k": 98.82005899705015,
+      "sent_to_api": 0.563,
+      "processing_eur_per_1k": 11.560000000000002,
+      "total_eur_per_1k": 47.16000000000001,
+      "p50_latency_ms": 791.6243945314368,
+      "p95_latency_ms": 1354.9674577580333,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 18.54974704890388,
+          "iou": 0.9883045151578763,
+          "sent_to_api": 0.463743676222597
+        },
+        "bags": {
+          "rejected_per_1k": 89.28571428571429,
+          "iou": 0.9737049793145474,
+          "sent_to_api": 0.5535714285714286
+        },
+        "bottles": {
+          "rejected_per_1k": 71.55635062611806,
+          "iou": 0.9754485875997791,
+          "sent_to_api": 0.5760286225402504
+        },
+        "jewellery": {
+          "rejected_per_1k": 121.95121951219512,
+          "iou": 0.8482574411769617,
+          "sent_to_api": 0.9467849223946785
+        },
+        "shoes": {
+          "rejected_per_1k": 21.76696542893726,
+          "iou": 0.9817186184589873,
+          "sent_to_api": 0.4148527528809219
+        }
+      }
+    },
+    "cascade_random_escalation": {
+      "photos": 3000.0,
+      "iou": 0.9407806944779404,
+      "boundary_f1": 0.9570768004426565,
+      "thin_parts_kept": 0.8664490279437553,
+      "shadow_kept": 0.0407529181459329,
+      "rejected_per_1k": 170.0,
+      "rejected_low_contrast_per_1k": 266.96165191740414,
+      "sent_to_api": 0.545,
+      "processing_eur_per_1k": 11.2,
+      "total_eur_per_1k": 113.2,
+      "p50_latency_ms": 762.9476107837269,
+      "p95_latency_ms": 1351.0431468042607,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 91.06239460370995,
+          "iou": 0.9785863548059013,
+          "sent_to_api": 0.5143338954468802
+        },
+        "bags": {
+          "rejected_per_1k": 157.46753246753246,
+          "iou": 0.9636869384257737,
+          "sent_to_api": 0.5827922077922078
+        },
+        "bottles": {
+          "rejected_per_1k": 178.89087656529517,
+          "iou": 0.9612923156525659,
+          "sent_to_api": 0.518783542039356
+        },
+        "jewellery": {
+          "rejected_per_1k": 423.50332594235033,
+          "iou": 0.7778751709129509,
+          "sent_to_api": 0.5432372505543237
+        },
+        "shoes": {
+          "rejected_per_1k": 87.06786171574905,
+          "iou": 0.973399634356108,
+          "sent_to_api": 0.558258642765685
+        }
+      }
+    },
+    "cascade_to_budget_api": {
+      "photos": 3000.0,
+      "iou": 0.8517209052762345,
+      "boundary_f1": 0.9058897765115923,
+      "thin_parts_kept": 0.5775332259667678,
+      "shadow_kept": 0.19270083786014136,
+      "rejected_per_1k": 289.0,
+      "rejected_low_contrast_per_1k": 479.35103244837757,
+      "sent_to_api": 0.563,
+      "processing_eur_per_1k": 2.552,
+      "total_eur_per_1k": 175.95199999999997,
+      "p50_latency_ms": 463.37968226263945,
+      "p95_latency_ms": 862.0402692493517,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 118.04384485666104,
+          "iou": 0.9518281469993756,
+          "sent_to_api": 0.463743676222597
+        },
+        "bags": {
+          "rejected_per_1k": 375.0,
+          "iou": 0.9062777929484519,
+          "sent_to_api": 0.5535714285714286
+        },
+        "bottles": {
+          "rejected_per_1k": 395.3488372093023,
+          "iou": 0.903734806883245,
+          "sent_to_api": 0.5760286225402504
+        },
+        "jewellery": {
+          "rejected_per_1k": 616.4079822616409,
+          "iou": 0.4057900203599737,
+          "sent_to_api": 0.9467849223946785
+        },
+        "shoes": {
+          "rejected_per_1k": 85.78745198463508,
+          "iou": 0.9529608808857172,
+          "sent_to_api": 0.4148527528809219
+        }
+      }
+    },
+    "finetuned_without_edge_loss": {
+      "photos": 3000.0,
+      "iou": 0.9062428786595347,
+      "boundary_f1": 0.9344858248033573,
+      "thin_parts_kept": 0.7689287591728488,
+      "shadow_kept": 0.019812552135735045,
+      "rejected_per_1k": 273.6666666666667,
+      "rejected_low_contrast_per_1k": 463.12684365781706,
+      "sent_to_api": 0.0,
+      "processing_eur_per_1k": 0.3,
+      "total_eur_per_1k": 164.49999999999997,
+      "p50_latency_ms": 6.640987000025689,
+      "p95_latency_ms": 6.640987000025689,
+      "by_category": {
+        "apparel": {
+          "rejected_per_1k": 119.73018549747049,
+          "iou": 0.9678938489872229,
+          "sent_to_api": 0.0
+        },
+        "bags": {
+          "rejected_per_1k": 243.5064935064935,
+          "iou": 0.9490180958070951,
+          "sent_to_api": 0.0
+        },
+        "bottles": {
+          "rejected_per_1k": 237.92486583184257,
+          "iou": 0.9468516945256981,
+          "sent_to_api": 0.0
+        },
+        "jewellery": {
+          "rejected_per_1k": 762.749445676275,
+          "iou": 0.6334707805241162,
+          "sent_to_api": 0.0
+        },
+        "shoes": {
+          "rejected_per_1k": 157.49039692701663,
+          "iou": 0.9541447083940696,
+          "sent_to_api": 0.0
+        }
+      }
+    }
+  }
+}

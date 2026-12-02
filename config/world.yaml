@@ -1,0 +1,9 @@
+# Simulated seller photos. Shapes, colours and clutter are invented; they are built to contain what makes real cutouts
+# hard: thin parts (bag handles, chains), products close to the background colour, cast shadows and busy backgrounds.
+size: 64
+categories: {shoes: 0.25, bottles: 0.20, bags: 0.20, jewellery: 0.15, apparel: 0.20}
+low_contrast: 0.22          # background colour close to the product's
+shadow: 0.45                # cast shadow on the background next to the product
+clutter: [0, 6]             # random objects on the background
+noise_sd: 0.025
+fill: [0.35, 0.70]          # how much of the frame the product takes in the seller's photo

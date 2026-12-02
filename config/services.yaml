@@ -1,0 +1,17 @@
+# External background-removal APIs, simulated. Prices and failure rates are assumptions to test the build/buy decision.
+external:
+  premium:
+    price_eur: 0.020
+    latency_ms: [700, 1400]
+    edge_jitter: 0.04         # share of edge pixels that move by one pixel
+    thin_drop: 0.08           # chance a thin part (handle, chain) is lost
+    low_contrast_bleed: 0.06  # chance the mask spills into a background of similar colour
+    shadow_kept: 0.04         # chance the cast shadow is kept as part of the product
+  budget:
+    price_eur: 0.004
+    latency_ms: [400, 900]
+    edge_jitter: 0.15
+    thin_drop: 0.55
+    low_contrast_bleed: 0.35
+    shadow_kept: 0.30
+in_house_latency_ms: {measured: true}

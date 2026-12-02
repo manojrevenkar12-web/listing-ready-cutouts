@@ -1,0 +1,12 @@
+# Main-image rules of the kind large marketplaces publish: pure white background, product fills most of the frame,
+# nothing cut off, no leftovers of the old background.
+fill_target: 0.85
+fill_range: [0.80, 0.92]
+max_missing_product: 0.03   # share of the true product missing from the listing image
+max_leftover: 0.03          # background pixels kept, as a share of the true product area
+edge_tolerance_px: 1        # errors within a pixel of the true edge are invisible at listing size
+white_level: 0.98
+rejected_listing_cost_eur: 0.60   # assumption: seller re-shoot or manual fix, plus a delayed sale
+escalation:
+  api: premium
+  expected_fix_rate: 0.85         # share of escalated rejections the API fixes; used to set the threshold

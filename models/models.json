@@ -1,0 +1,8 @@
+{
+  "training_hash": "8ae8ae14ea407789",
+  "seconds": {
+    "generic": 34.3,
+    "finetuned": 104.1,
+    "no_boundary": 110.8
+  }
+}
